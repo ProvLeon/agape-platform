@@ -5,6 +5,8 @@ from app import create_app
 from app.services.socket_service import socketio
 import logging
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(
     level=logging.INFO,
